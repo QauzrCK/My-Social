@@ -1,4 +1,4 @@
-/* Basic reset and page setup */
+
 * {
     margin: 0;
     padding: 0;
@@ -11,7 +11,7 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    /* Gentle pink-to-blue gradient background */
+
     background: linear-gradient(to bottom, #fce4ec, #e3f2fd);
 }
 
@@ -20,12 +20,11 @@ body {
     padding: 20px;
 }
 
-/* Heading "Our Socials" */
 h2 {
     font-size: 22px;
-    font-weight: 400; /* Lighter font weight */
+    font-weight: 400;
     color: #333;
-    letter-spacing: 2px; /* Spaced-out letters */
+    letter-spacing: 2px; 
     margin: 15px 0;
 }
 
@@ -83,4 +82,5 @@ hr {
 /* Change icon color to white on hover */
 .icon-button:hover i {
     color: #ffffff;
+
 }

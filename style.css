@@ -28,24 +28,22 @@ h2 {
     margin: 15px 0;
 }
 
-/* Horizontal lines */
+
 hr {
     border: 0;
     height: 1px;
     background-color: #dddddd;
     width: 250px;
-    margin: 10px auto; /* Center the lines */
+    margin: 10px auto; 
 }
 
-/* The 3x3 grid container */
 .icon-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr); /* 3 columns */
-    gap: 15px; /* Space between buttons */
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 15px; 
     margin-top: 25px;
 }
 
-/* Each icon button */
 .icon-button {
     display: flex;
     justify-content: center;
@@ -53,33 +51,26 @@ hr {
     width: 75px;
     height: 75px;
     background-color: #ffffff;
-    border-radius: 20px; /* Rounded corners */
-    text-decoration: none; /* Remove underline from links */
+    border-radius: 20px; 
+    text-decoration: none; 
     
-    /* Subtle shadow */
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
     
-    /* Smooth transition for hover effect */
     transition: all 0.3s ease;
 }
 
-/* The icon itself */
 .icon-button i {
     font-size: 30px;
-    color: #222222; /* Dark icon color */
+    color: #222222; 
     transition: color 0.3s ease;
 }
 
-/* --- The Hover Effect --- */
-/* This happens when you move your mouse over a button */
-
 .icon-button:hover {
-    background-color: #00acee; /* Blue background (like the Twitter button) */
-    transform: scale(1.05); /* Slightly enlarge the button */
-    box-shadow: 0 6px 15px rgba(0, 172, 238, 0.3); /* Blue shadow */
+    background-color: #00acee; 
+    transform: scale(1.05); 
+    box-shadow: 0 6px 15px rgba(0, 172, 238, 0.3); 
 }
 
-/* Change icon color to white on hover */
 .icon-button:hover i {
     color: #ffffff;
 
